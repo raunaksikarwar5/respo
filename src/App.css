@@ -1,0 +1,154 @@
+ 
+ 
+ 
+ 
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 24px;
+  padding: 35px;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.card h1,
+.card h2,
+.card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  box-shadow: 0 0 0 3px rgba(255,255,255,0.3);
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.register-btn {
+  background: #10b981;
+  color: white;
+}
+
+.login-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.google-btn {
+  background: white;
+  color: #333;
+}
+
+.otp-btn {
+  background: #f59e0b;
+  color: white;
+}
+
+.verify-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+#recaptcha-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-card {
+  width: 500px;
+  padding: 40px;
+  text-align: center;
+
+  background: rgba(255,255,255,.15);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+
+  color: white;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+.dashboard-card h1 {
+  margin-bottom: 20px;
+}
+
+.dashboard-card p {
+  margin: 20px 0;
+  font-size: 18px;
+}
